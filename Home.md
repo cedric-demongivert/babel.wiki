@@ -1,1 +1,1 @@
-> Fun fact : CodeMirror et Acorn ont été créés par la même personne :v
+> Fun fact : CodeMirror et [Acorn.js](https://github.com/cedric-demongivert/babel/wiki/Acorn.js) ont été créés par la même personne :v
