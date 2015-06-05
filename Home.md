@@ -1,1 +1,1 @@
-> Fun fact : CodeMirror et Acorn ont été créé par la même personne :v
+> Fun fact : CodeMirror et Acorn ont été créés par la même personne :v
