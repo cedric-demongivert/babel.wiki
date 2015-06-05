@@ -1,1 +1,1 @@
-Welcome to the babel wiki!
+> Fun fact : CodeMirror et Acorn ont été créé par la même personne :v
