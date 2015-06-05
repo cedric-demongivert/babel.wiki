@@ -1,1 +1,1 @@
-> Fun fact : CodeMirror et [Acorn.js](https://github.com/cedric-demongivert/babel/wiki/Acorn.js) ont été créés par la même personne :v
+Golden rule : ne pas commit sur master quelque chose qui bug svp ^^
