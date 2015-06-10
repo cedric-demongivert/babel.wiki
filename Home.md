@@ -1,3 +1,2 @@
-Golden rule : ne pas commit sur master quelque chose qui bug svp ^^
-
-Oui j'avais oublié de commit deux fichiers...
+### Notes 
+- Si jamais on vient à utiliser Npm / Bower / Grunt, supprimer le dossier libs.
