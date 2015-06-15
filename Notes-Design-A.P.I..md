@@ -1,3 +1,7 @@
+# Introduction
+
+Notez ici les idées de design, schémas, UML pour l'API à développer.
+
 # Objets
 
 ## $Code
