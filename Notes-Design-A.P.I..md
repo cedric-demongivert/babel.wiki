@@ -49,6 +49,55 @@ Arbre syntaxique (privé), créé par la méthode _Acorn.parse_.
 ## $ExecutionSession
 Une session d'éxécution c'est un interpréteur, bref, un arbre syntaxique, un scope, et c'est partit pour un tour. Dans la pratique, les plugins de visualisation de la pile et des valeurs du scope devrait ce brancher sur un objet ExecutionSession.
 
+### Constructeur
+
+- **$script** :
+
+Script rattaché à la session.
+
+### Méthodes 
+- **$step**() : 
+
+Passer à l'étape d'exécution suivante.
+
+- **$run**() : 
+
+Finir l'exécution du programme à tout prix.
+
+- **$runWhile**(callback) : 
+
+Continue l'exécution jusqu'à un certain point (callback).
+
+- **$isStart**() : 
+
+L'exécution à commencé.
+
+- **$isFinish**() : 
+
+L'exécution est terminée.
+
+- **$prepare**() : 
+
+Exécute le script jusqu'à l'avant dernier appel, pour permettre des exécutions supplémentaires
+(notamment pour les tests unitaires)
+
+- **$call**(functionName, ...args) : 
+
+Appelle une fonction du script, de préférence après un appel à _$prepare_.
+
+- **$scope**() : 
+
+Retourne le scope actuel.
+
+### Attributs
+- **$$acorn** : 
+
+(privé) Objet Acorn.JS (interpréteur)
+
+- **$script** : 
+
+Script associé à la session
+
 ## $Node
 Noeud de l'arbre syntaxique (wrapper) permet de récupérer des données.
 
