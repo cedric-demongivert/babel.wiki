@@ -93,7 +93,7 @@ Les deux opérateurs disponibles sont :
 
 ### Validation et gestion des erreurs
 
-A chaque étape d'une requête il est possible de définir des messages d'erreurs avec _[error:"message']_ et _[named:identifier]_
+A chaque étape d'une requête il est possible de définir des messages d'erreurs avec _[error:"message"]_ et _[named:identifier]_
 
 Par exemple : 
 
