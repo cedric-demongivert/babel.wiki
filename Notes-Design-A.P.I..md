@@ -101,5 +101,44 @@ Script associé à la session
 ## $Node
 Noeud de l'arbre syntaxique (wrapper) permet de récupérer des données.
 
+### Constructeur
+- **node** : 
+
+Noeud acorn wrappé.
+
+### Méthodes
+- **$childs**() : 
+
+Retourne la liste des enfants.
+
+- **$is**(str) : 
+
+Vérifie si le noeud est d'un type particulier.
+
+- **$hasChild**() : 
+
+Vérifie si le noeud possède des enfants.
+
+- **$each**(callback) : 
+
+Parcourt de la liste des enfants.
+
+- **$childsCount**() :
+
+Retourne le nombre d'enfants.
+
+- **$child**(index) : 
+
+Retourne un enfant particulier.
+
+### Attributs 
+- **$$node** : 
+
+Noeud acorn.
+
+- **$parent** : 
+
+Node parent si renseigné.
+
 ## $Editor
 IDE
