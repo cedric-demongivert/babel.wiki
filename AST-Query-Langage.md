@@ -26,9 +26,9 @@ Voici une liste des noeuds récupérables :
 
 Il est possible de rechercher plus finement des fonctions : 
 
-- ** function ** : Récupère toutes les fonctions.
+- **function** : Récupère toutes les fonctions.
 
-- ** function ** _identifier_ : Récupère une fonction ayant un nom particulier.
+- **function** _identifier_ : Récupère une fonction ayant un nom particulier.
 
 ### Récupérer un noeud dans les fils directs
 
