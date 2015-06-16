@@ -66,7 +66,7 @@ S'exécutera de la manière suivante :
 
 ### Concaténer le résultat de plusieurs requêtes
 
-Pour récupérer les résultat de différentes requêtes, il suffit de les séparés par des virgules. Par exemple la requête suivante :
+Pour récupérer les résultat de différentes requêtes, il suffit de les séparer par des virgules. Par exemple la requête suivante :
 
 _root_ **.** _function a_**,** _root_ **.** _function b_
 
