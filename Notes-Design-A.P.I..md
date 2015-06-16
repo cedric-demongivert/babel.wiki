@@ -142,3 +142,28 @@ Node parent si renseigné.
 
 ## $Editor
 IDE
+
+## $Exercice
+
+Exercice en général, cet objet permet d'attacher des tests unitaires, des vérifications structurelles, etc...
+
+### Méthodes
+- **$addUnitTest**(callback) : 
+
+Ajouter un test unitaire à l'exercice.
+
+- **$addStructureTest**(query) : 
+
+Ajoute un test structurel.
+
+- **$setBaseCode**($code) : 
+
+Code par défaut.
+
+- **$addLockedLine**(number) : 
+
+Lock une ligne.
+
+## $UnitTest
+
+Test unitaire, c'est une fonction qui retourne vrai / faux et qui est exécutée avec un objet contenant les bibliothèques de l'API par défaut.
