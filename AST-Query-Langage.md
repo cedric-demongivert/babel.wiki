@@ -4,7 +4,7 @@ Ce papier à pour objectif de présenter le langage de requête sur l'arbre synt
 
 ## Rechercher des noeuds
 
-Une requête démare toujours par le token 'root', représentant la racine de l'arbre. 
+Une requête démare toujours par le token **root**, représentant la racine de l'arbre. 
 
 ### Les types de noeuds récupérables 
 
